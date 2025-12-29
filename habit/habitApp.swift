@@ -11,7 +11,8 @@ import SwiftUI
 struct habitApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            CustomTabRoot()
+            Color.black
         }
     }
 }
